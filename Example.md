@@ -12,13 +12,13 @@ cd $GOPATH/src/github.com/snikch/goodman/example
 
 3. Install dredd through package.json provided
 ```bash
-# Make sure cwd is /examples
+# Make sure cwd is $GOPATH/src/github.com/snikch/goodman/example
 npm install
 ```
 
 4. Install vendor'ed libraries through govendor
 ```bash
-# Make sure cwd is /examples
+# Make sure cwd is $GOPATH/src/github.com/snikch/goodman/example
 $GOPATH/bin/govendor sync
 ```
 
