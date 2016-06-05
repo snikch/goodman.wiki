@@ -159,7 +159,7 @@ func main() {
 }
 ```
 
-As you can see in this file, it opens a sqlite database, creates a users table, and before the `Users > Endpoint > Getting a single user` transaction, seeds a user with an id of 1 into the database.  Dredd will tell goodman when the transaction is about to happen and the hook callback will be executed so that when the `/users/1` endpoint is requested the necessary data will be in the database.
+As you can see in this file, it opens a sqlite database, creates a users table, and before the `Users > Endpoint > Getting a single user` transaction, seeds a user with an id of 1 into the database.  Dredd will tell goodman when the transaction is about to happen and the hook callback will be executed so that when the `/users/1` endpoint is requested the necessary data exist in the database.
 
 ##Running the example
 1. Install the command if you haven't already, instructions can be found [here](https://github.com/snikch/goodman/wiki/Installtion)
