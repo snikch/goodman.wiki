@@ -5,12 +5,12 @@ Make sure you are familiar with [Dredd](https://github.com/apiaryio/dredd) and [
 This guide will help you get up and running with Dredd using the `goodman` tool to provide hooks into Dredd events.
 
 ##Getting Started
-1. [Introduction](https://github.com/snickh/goodman/wiki/Introduction)
-3. [Installation](https://github.com/snickh/goodman/wiki/Installation)
+1. [Introduction](https://github.com/snikch/goodman/wiki/Introduction)
+3. [Installation](https://github.com/snikch/goodman/wiki/Installation)
 
 
 ##Examples
-- [Laravel](https://github.com/snickh/goodman/wiki/Example)
+- [Laravel](https://github.com/snikch/goodman/wiki/Example)
 
 ##Help
 
