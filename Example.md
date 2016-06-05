@@ -36,7 +36,7 @@ FORMAT: 1A
             }
 ```
 
-The api blueprint file specifies two endpoints, one that is very simple and another that we will need to have a user already in the database for.
+The api blueprint file specifies two endpoints `/message` and `/users/{id}`.  The `/message` endpoint is not very interesting but the `/users/{id}` endpoint in a typical application would query a database for a user with the id given in the URL.  We will use the goodman hooks to seed the database prior to Dredd making a request to this endpoint.
 
 The go app we are testing is in a single file in main.go
 
