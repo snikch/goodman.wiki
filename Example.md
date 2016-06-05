@@ -1,4 +1,4 @@
-The following is a sample Go web service that is tested with Dredd and goodman to help you understand how goodman can be used to help bootstrap your application.  Specifically, it will be used to show how you can use dredd hooks to seed a database before API endpoints are tested that require data.  This example will be using a sqlite database.
+The following is a sample Go web service that is tested with Dredd and goodman to help you understand how goodman can be used to help bootstrap your application.  Specifically, it will be used to seed the web application's database before API endpoints that query the database are requested.  This example will be using a sqlite database.
 
 **This example uses [govendor](https://github.com/kardianos/govendor), you must install this prior to running the example**
 
