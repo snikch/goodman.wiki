@@ -6,11 +6,8 @@ This guide will help you get up and running with Dredd using the `goodman` tool 
 
 ##Getting Started
 1. [Introduction](https://github.com/snikch/goodman/wiki/Introduction)
-3. [Installation](https://github.com/snikch/goodman/wiki/Installation)
-
-
-##Examples
-- [Laravel](https://github.com/snikch/goodman/wiki/Example)
+2. [Installation](https://github.com/snikch/goodman/wiki/Installation)
+3. [Example](https://github.com/snikch/goodman/wiki/Example)
 
 ##Help
 
