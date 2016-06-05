@@ -183,4 +183,4 @@ $GOPATH/bin/govendor sync
 
 5. Run dredd with the provided Makefile
 `make dredd`
-  - The Makefile is made available to compile both the hooks/hooks.go and main.go files and then run dredd.  This just so it is easily done in one step.
+  - The Makefile (and dredd target) is provided to compile both the hooks/hooks.go and main.go files and then run dredd.  This is so that the necessary steps can be executed in a single command.  Please see the Makefile for more details.
